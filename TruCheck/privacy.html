@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - TruCheck</title>
+    <link rel="stylesheet" href="pricing.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <span class="shield-icon">🛡️</span>
+                <h1>TruCheck</h1>
+            </div>
+            <nav>
+                <a href="pricing.html">Home</a>
+                <a href="terms.html">Terms of Service</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" style="padding: 3rem 0 2rem;">
+        <div class="container">
+            <h1 class="hero-title" style="font-size: 2.5rem;">Privacy Policy</h1>
+            <p class="hero-subtitle">Last Updated: November 23, 2024</p>
+        </div>
+    </section>
+
+    <section style="padding: 2rem 0 4rem; background: var(--dark-bg);">
+        <div class="container" style="max-width: 900px;">
+            <div
+                style="background: var(--card-bg); border: 1px solid var(--border); border-radius: 16px; padding: 3rem; color: var(--text); line-height: 1.8;">
+
+                <h2 style="color: var(--primary); margin-bottom: 1rem;">1. Introduction</h2>
+                <p>TruCheck ("we," "our," or "us") respects your privacy and is committed to protecting your personal
+                    data. This privacy policy explains how we collect, use, store, and protect your information when you
+                    use our browser extension and related services.</p>
+
+                <h2 style="color: var(--primary); margin-top: 2rem; margin-bottom: 1rem;">2. Information We Collect</h2>
+
+                <h3 style="color: var(--secondary); margin-top: 1.5rem;">2.1 Account Information</h3>
+                <ul style="margin-left: 2rem;">
+                    <li><strong>Email Address:</strong> Required for account creation and communication</li>
+                    <li><strong>Password:</strong> Stored securely using bcrypt hashing (we never see your plain
+                        password)</li>
+                    <li><strong>Google Account Info:</strong> If you sign in with Google, we receive your email and
+                        profile ID</li>
+                </ul>
+
+                <h3 style="color: var(--secondary); margin-top: 1.5rem;">2.2 Subscription Data</h3>
+                <ul style="margin-left: 2rem;">
+                    <li>Plan type (Family or Company)</li>
+                    <li>Subscription status and dates</li>
+                    <li>Payment transaction IDs (not credit card details)</li>
+                </ul>
+
+                <h3 style="color: var(--secondary); margin-top: 1.5rem;">2.3 Monitored Emails (Premium Users)</h3>
+                <ul style="margin-left: 2rem;">
+                    <li>Email addresses you choose to monitor</li>
+                    <li>Breach status and last checked timestamps</li>
+                    <li>Number of breaches detected</li>
+                </ul>
+
+                <h3 style="color: var(--secondary); margin-top: 1.5rem;">2.4 Browsing Data</h3>
+                <ul style="margin-left: 2rem;">
+                    <li><strong>URL Analysis:</strong> We analyze URLs you visit to calculate Trust Scores</li>
+                    <li><strong>Local Processing:</strong> Phishing detection happens locally in your browser</li>
+                    <li><strong>Not Stored:</strong> We do NOT store your browsing history on our servers</li>
+                </ul>
+
+                <h3 style="color: var(--secondary); margin-top: 1.5rem;">2.5 Technical Data</h3>
+                <ul style="margin-left: 2rem;">
+                    <li>Browser type and version</li>
+                    <li>Extension version</li>
+                    <li>Error logs (for debugging)</li>
+                </ul>
+
+                <h2 style="color: var(--primary); margin-top: 2rem; margin-bottom: 1rem;">3. How We Use Your Information
+                </h2>
+                <p>We use your data to:</p>
+                <ul style="margin-left: 2rem; margin-top: 0.5rem;">
+                    <li><strong>Provide Services:</strong> Phishing detection, breach monitoring, alerts</li>
+                    <li><strong>Process Payments:</strong> Handle subscriptions via Razorpay</li>
+                    <li><strong>Send Notifications:</strong> Breach alerts, security updates, account changes</li>
+                    <li><strong>Improve Security:</strong> Analyze threats and enhance detection algorithms</li>
+                    <li><strong>Customer Support:</strong> Respond to your questions and issues</li>
+                    <li><strong>Legal Compliance:</strong> Meet legal obligations and prevent fraud</li>
+                </ul>
+
+                <h2 style="color: var(--primary); margin-top: 2rem; margin-bottom: 1rem;">4. Where Your Data Is Stored
+                </h2>
+                <p><strong>Database Location:</strong> Your credentials and subscription data are stored in our SQLite
+                    database (`trucheck.db`) on our secure servers.</p>
+                <ul style="margin-left: 2rem; margin-top: 0.5rem;">
+                    <li><strong>Passwords:</strong> Hashed using bcrypt (industry-standard encryption)</li>
+                    <li><strong>Location:</strong> Currently hosted locally (in production: cloud-hosted with encryption
+                        at rest)</li>
+                    <li><strong>Backup:</strong> Regular automated backups for data recovery</li>
+                </ul>
+
+                <h2 style="color: var(--primary); margin-top: 2rem; margin-bottom: 1rem;">5. Third-Party Services</h2>
+                <p>We share data with trusted third parties ONLY when necessary:</p>
+
+                <h3 style="color: var(--secondary); margin-top: 1.5rem;">5.1 Have I Been Pwned (HIBP)</h3>
+                <ul style="margin-left: 2rem;">
+                    <li>We send email addresses to HIBP API to check for breaches</li>
+                    <li>HIBP's privacy policy: <a href="https://haveibeenpwned.com/Privacy"
+                            style="color: var(--primary);">https://haveibeenpwned.com/Privacy</a></li>
+                </ul>
+
+                <h3 style="color: var(--secondary); margin-top: 1.5rem;">5.2 Razorpay (Payment Processing)</h3>
+                <ul style="margin-left: 2rem;">
+                    <li>Handles all payment transactions securely</li>
+                    <li>We receive transaction IDs, not card details</li>
+                    <li>Razorpay's privacy policy: <a href="https://razorpay.com/privacy/"
+                            style="color: var(--primary);">https://razorpay.com/privacy/</a></li>
+                </ul>
+
+                <h3 style="color: var(--secondary); margin-top: 1.5rem;">5.3 WHOIS API</h3>
+                <ul style="margin-left: 2rem;">
+                    <li>We query domain ages for phishing detection</li>
+                    <li>Only domain names are sent (not your personal data)</li>
+                </ul>
+
+                <h3 style="color: var(--secondary); margin-top: 1.5rem;">5.4 Google OAuth</h3>
+                <ul style="margin-left: 2rem;">
+                    <li>If you sign in with Google, we receive your email and profile ID</li>
+                    <li>Google Privacy Policy: <a href="https://policies.google.com/privacy"
+                            style="color: var(--primary);">https://policies.google.com/privacy</a></li>
+                </ul>
+
+                <h2 style="color: var(--primary); margin-top: 2rem; margin-bottom: 1rem;">6. Data Security</h2>
+                <p>We implement industry-standard security measures:</p>
+                <ul style="margin-left: 2rem; margin-top: 0.5rem;">
+                    <li>✅ <strong>Password Hashing:</strong> Bcrypt with salt rounds</li>
+                    <li>✅ <strong>HTTPS:</strong> All communications encrypted in transit</li>
+                    <li>✅ <strong>SQL Injection Protection:</strong> Parameterized queries</li>
+                    <li>✅ <strong>Payment Security:</strong> PCI-DSS compliant via Razorpay</li>
+                    <li>✅ <strong>Access Control:</strong> Limited employee access to data</li>
+                    <li>✅ <strong>Regular Audits:</strong> Security reviews and updates</li>
+                </ul>
+                <p style="margin-top: 1rem;"><strong>Note:</strong> No method of transmission over the Internet is 100%
+                    secure. While we strive to protect your data, we cannot guarantee absolute security.</p>
+
+                <h2 style="color: var(--primary); margin-top: 2rem; margin-bottom: 1rem;">7. Your Data Rights</h2>
+                <p>You have the right to:</p>
+                <ul style="margin-left: 2rem; margin-top: 0.5rem;">
+                    <li><strong>Access:</strong> Request a copy of your personal data</li>
+                    <li><strong>Rectification:</strong> Correct inaccurate data</li>
+                    <li><strong>Deletion:</strong> Request deletion of your account and data</li>
+                    <li><strong>Portability:</strong> Receive your data in a machine-readable format</li>
+                    <li><strong>Withdraw Consent:</strong> Opt-out of marketing emails anytime</li>
+                    <li><strong>Complain:</strong> File a complaint with your data protection authority</li>
+                </ul>
+                <p style="margin-top: 1rem;">To exercise these rights, contact us at
+                    <strong>privacy@trucheck.com</strong></p>
+
+                <h2 style="color: var(--primary); margin-top: 2rem; margin-bottom: 1rem;">8. Data Retention</h2>
+                <ul style="margin-left: 2rem;">
+                    <li><strong>Active Accounts:</strong> Data retained while your account is active</li>
+                    <li><strong>After Cancellation:</strong> Data retained for 30 days, then deleted</li>
+                    <li><strong>Legal Requirements:</strong> Some data may be retained longer for legal/tax purposes
+                    </li>
+                    <li><strong>Breach Alerts:</strong> Historical breach data deleted after 90 days</li>
+                </ul>
+
+                <h2 style="color: var(--primary); margin-top: 2rem; margin-bottom: 1rem;">9. Cookies and Tracking</h2>
+                <p>TruCheck uses minimal cookies:</p>
+                <ul style="margin-left: 2rem; margin-top: 0.5rem;">
+                    <li><strong>Session Cookies:</strong> To keep you logged in</li>
+                    <li><strong>LocalStorage:</strong> To cache settings locally</li>
+                    <li><strong>No Tracking:</strong> We do NOT use advertising cookies or third-party trackers</li>
+                </ul>
+
+                <h2 style="color: var(--primary); margin-top: 2rem; margin-bottom: 1rem;">10. Children's Privacy</h2>
+                <p>TruCheck is not intended for users under 13 years of age. We do not knowingly collect data from
+                    children. If we discover that we have collected data from a child, we will delete it immediately.
+                </p>
+
+                <h2 style="color: var(--primary); margin-top: 2rem; margin-bottom: 1rem;">11. International Data
+                    Transfers</h2>
+                <p>Your data may be transferred to and processed in countries other than your own. We ensure appropriate
+                    safeguards are in place to protect your data in accordance with this policy.</p>
+
+                <h2 style="color: var(--primary); margin-top: 2rem; margin-bottom: 1rem;">12. Changes to This Policy
+                </h2>
+                <p>We may update this Privacy Policy from time to time. We will notify you of significant changes via:
+                </p>
+                <ul style="margin-left: 2rem; margin-top: 0.5rem;">
+                    <li>Email to your registered address</li>
+                    <li>A notice in the extension</li>
+                    <li>Updating the "Last Updated" date at the top of this page</li>
+                </ul>
+                <p>Continued use after changes indicates acceptance of the updated policy.</p>
+
+                <h2 style="color: var(--primary); margin-top: 2rem; margin-bottom: 1rem;">13. Contact Us</h2>
+                <p>If you have questions or concerns about this Privacy Policy or our data practices:</p>
+                <ul style="margin-left: 2rem; margin-top: 0.5rem; list-style: none;">
+                    <li><strong>Email:</strong> privacy@trucheck.com</li>
+                    <li><strong>Support:</strong> support@trucheck.com</li>
+                    <li><strong>Address:</strong> [Your Business Address]</li>
+                </ul>
+
+                <hr style="margin: 2rem 0; border: none; border-top: 1px solid var(--border);">
+
+                <p style="text-align: center; color: var(--text-muted); font-size: 0.9rem;">
+                    By using TruCheck, you acknowledge that you have read and understood this Privacy Policy.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 TruCheck. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="terms.html">Terms of Service</a>
+                <a href="pricing.html">Pricing</a>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

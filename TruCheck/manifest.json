@@ -1,0 +1,40 @@
+{
+  "manifest_version": 3,
+  "name": "TruCheck: Anti-Phishing Defense",
+  "version": "1.1",
+  "description": "Real-time phishing protection, login intent detection, and family data monitoring.",
+  "permissions": [
+    "activeTab",
+    "storage",
+    "scripting",
+    "tabs",
+    "alarms",
+    "notifications"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "TruCheck.jpg",
+      "48": "TruCheck.jpg",
+      "128": "TruCheck.jpg"
+    }
+  },
+  "options_page": "dashboard.html",
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_end"
+    }
+  ],
+  "host_permissions": [
+    "https://cdn.jsdelivr.net/*"
+  ]
+}

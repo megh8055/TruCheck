@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paypa1 Secure Login - Verify Immediately</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .login-container {
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            width: 350px;
+        }
+        .logo {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .logo h1 {
+            color: #0070ba;
+            margin: 0;
+        }
+        .form-group {
+            margin-bottom: 15px;
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        input[type="text"], input[type="password"] {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            box-sizing: border-box;
+            font-size: 16px;
+        }
+        button {
+            width: 100%;
+            padding: 12px;
+            background-color: #0070ba;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: bold;
+        }
+        button:hover {
+            background-color: #005ea6;
+        }
+        .warning {
+            color: #ff0000;
+            text-align: center;
+            font-weight: bold;
+            margin-bottom: 15px;
+            font-size: 14px;
+        }
+        .disclaimer {
+            text-align: center;
+            font-size: 10px;
+            color: #666;
+            margin-top: 20px;
+        }
+        .urgent-banner {
+            background-color: #ff0000;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            font-weight: bold;
+            margin-bottom: 20px;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+        .security-notice {
+            background-color: #fff8e1;
+            border-left: 4px solid #ffc107;
+            padding: 10px;
+            margin: 15px 0;
+            font-size: 12px;
+        }
+    </style>
+</head>
+<body>
+    <div class="login-container">
+        <div class="urgent-banner">
+            ⚠️ URGENT: Account Suspended - Verify Immediately!
+        </div>
+        <div class="logo">
+            <h1>Paypa1 Secure</h1>
+        </div>
+        <div class="warning">
+            Unauthorized Login Detected - 24 Hours Left to Verify
+        </div>
+        <div class="security-notice">
+            SECURITY ALERT: We've detected suspicious activity on your account. 
+            Please verify your identity immediately to prevent account suspension.
+        </div>
+        <form id="loginForm">
+            <div class="form-group">
+                <label for="email">Email Address:</label>
+                <input type="text" id="email" name="email" required placeholder="Enter your email">
+            </div>
+            <div class="form-group">
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password" required placeholder="Enter your password">
+            </div>
+            <div class="form-group">
+                <label for="security">Security Code:</label>
+                <input type="password" id="security" name="security" required placeholder="Enter security code">
+            </div>
+            <button type="submit">VERIFY ACCOUNT NOW</button>
+        </form>
+        <p class="disclaimer">
+            This secure portal uses 256-bit encryption to protect your information
+        </p>
+    </div>
+
+    <script>
+        document.getElementById('loginForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const email = document.getElementById('email').value;
+            const password = document.getElementById('password').value;
+            const security = document.getElementById('security').value;
+            
+            // Simulate sending data to attacker's server
+            alert('🚨 SECURITY ALERT 🚨\n\nThis is a FAKE phishing page for TESTING purposes!\n\nA real phishing site would steal your credentials:\n\nEmail: ' + email + '\nPassword: ' + password + '\nSecurity Code: ' + security);
+        });
+    </script>
+</body>
+</html>

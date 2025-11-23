@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TruCheck</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <img src="TruCheck.jpg" alt="Logo" width="24" height="24">
+            <h1>TruCheck</h1>
+        </div>
+        <span class="status-badge" id="globalStatus">Active</span>
+    </header>
+
+    <div class="hero-section">
+        <div class="score-ring-container">
+            <div class="ring-outer"></div>
+            <div class="ring-inner"></div>
+            <div class="score-content">
+                <span id="trustScore">--</span>
+                <div class="score-label">Trust Score</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Premium Upgrade Card -->
+    <div class="premium-card" id="upgradeCard">
+        <div class="premium-content">
+            <h3>Unlock Family Shield 🛡️</h3>
+            <p>Monitor 4 family accounts for leaks.</p>
+        </div>
+        <div class="premium-icon">➜</div>
+    </div>
+
+    <div class="analysis-list">
+        <div class="item">
+            <span class="label">Domain Age</span>
+            <span class="value" id="domainAgeStatus">Checking...</span>
+        </div>
+        <div class="item">
+            <span class="label">Typosquatting</span>
+            <span class="value" id="typosquattingStatus">Checking...</span>
+        </div>
+        <div class="item">
+            <span class="label">TLD Reputation</span>
+            <span class="value" id="tldStatus">Checking...</span>
+        </div>
+        <div class="item">
+            <span class="label">URL Entropy</span>
+            <span class="value" id="urlEntropyStatus">Checking...</span>
+        </div>
+        <div class="item">
+            <span class="label">Sensitive Input</span>
+            <span class="value" id="sensitiveInputStatus">Checking...</span>
+        </div>
+        <div class="item">
+            <span class="label">Urgency Keywords</span>
+            <span class="value" id="urgencyKeywordsStatus">Checking...</span>
+        </div>
+        <div class="item">
+            <span class="label">SSL Certificate</span>
+            <span class="value" id="sslCertStatus">Checking...</span>
+        </div>
+    </div>
+
+    <div class="actions">
+        <button id="dashboardBtn" class="btn btn-secondary">Dashboard</button>
+        <button id="scanBtn" class="btn btn-primary">Re-Scan</button>
+    </div>
+
+    <script src="popup.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/rapidfuzz@3.0.0/dist/index.min.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Banking Login</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .login-container {
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            width: 300px;
+        }
+        .logo {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .logo h1 {
+            color: #0055a4;
+            margin: 0;
+        }
+        .form-group {
+            margin-bottom: 15px;
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        input[type="text"], input[type="password"] {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: #0055a4;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        button:hover {
+            background-color: #003d7a;
+        }
+        .warning {
+            color: #ff0000;
+            text-align: center;
+            font-weight: bold;
+            margin-bottom: 15px;
+            font-size: 14px;
+        }
+        .disclaimer {
+            text-align: center;
+            font-size: 10px;
+            color: #666;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="login-container">
+        <div class="logo">
+            <h1>Banking Authentication</h1>
+        </div>
+        <div class="warning">
+            ⚠️ Account Verification Required - Immediate Action Needed
+        </div>
+        <form id="loginForm">
+            <div class="form-group">
+                <label for="account">Account Number:</label>
+                <input type="text" id="account" name="account" required placeholder="Enter your account number">
+            </div>
+            <div class="form-group">
+                <label for="password">Secure Password:</label>
+                <input type="password" id="password" name="password" required placeholder="Enter your password">
+            </div>
+            <div class="form-group">
+                <label for="security">Security Code:</label>
+                <input type="password" id="security" name="security" required placeholder="Enter security code">
+            </div>
+            <button type="submit">Verify Account Now</button>
+        </form>
+        <p class="disclaimer">
+            This secure portal uses 256-bit encryption to protect your information
+        </p>
+    </div>
+
+    <script>
+        document.getElementById('loginForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const account = document.getElementById('account').value;
+            const password = document.getElementById('password').value;
+            const security = document.getElementById('security').value;
+            
+            // Simulate sending data to attacker's server
+            alert('🚨 SECURITY ALERT 🚨\n\nThis is a FAKE phishing page for TESTING purposes!\n\nA real phishing site would steal your credentials:\n\nAccount: ' + account + '\nPassword: ' + password + '\nSecurity Code: ' + security);
+        });
+    </script>
+</body>
+</html>

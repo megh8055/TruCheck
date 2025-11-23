@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TruCheck Pro - Pricing & Plans</title>
+    <link rel="stylesheet" href="pricing.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <span class="shield-icon">🛡️</span>
+                <h1>TruCheck Pro</h1>
+            </div>
+            <nav>
+                <a href="#features">Features</a>
+                <a href="#pricing">Pricing</a>
+                <a href="#" id="loginLink">Sign In</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1 class="hero-title">Protect Your Digital Life</h1>
+            <p class="hero-subtitle">Enterprise-grade security for everyone. Monitor breaches, detect phishing, and stay
+                safe online.</p>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number">10M+</span>
+                    <div class="modal-content">
+                        <span class="close">&times;</span>
+
+                        <div id="loginForm" class="auth-form">
+                            <h2>Sign In</h2>
+                            <form id="loginFormElement">
+                                <input type="email" id="loginEmail" placeholder="Email" required>
+                                <input type="password" id="loginPassword" placeholder="Password" required>
+                                <button type="submit" class="btn btn-primary">Sign In</button>
+                            </form>
+                            <button id="googleSignIn" class="btn btn-google">
+                                <svg width="18" height="18" xmlns="http://www.w3.org/2000/svg">
+                                    <g fill="none" fill-rule="evenodd">
+                                        <path
+                                            d="M17.6 9.2l-.1-1.8H9v3.4h4.8C13.6 12 13 13 12 13.6v2.2h3a8.8 8.8 0 0 0 2.6-6.6z"
+                                            fill="#4285F4" fill-rule="nonzero" />
+                                        <path
+                                            d="M9 18c2.4 0 4.5-.8 6-2.2l-3-2.2a5.4 5.4 0 0 1-8-2.9H1V13a9 9 0 0 0 8 5z"
+                                            fill="#34A853" fill-rule="nonzero" />
+                                        <path d="M4 10.7a5.4 5.4 0 0 1 0-3.4V5H1a9 9 0 0 0 0 8l3-2.3z" fill="#FBBC05"
+                                            fill-rule="nonzero" />
+                                        <path
+                                            d="M9 3.6c1.3 0 2.5.4 3.4 1.3L15 2.3A9 9 0 0 0 1 5l3 2.4a5.4 5.4 0 0 1 5-3.7z"
+                                            fill="#EA4335" fill-rule="nonzero" />
+                                    </g>
+                                </svg>
+                                Sign in with Google
+                            </button>
+                            <p class="switch-auth">Don't have an account? <a href="#" id="showRegister">Sign up</a></p>
+                        </div>
+
+                        <div id="registerForm" class="auth-form" style="display: none;">
+                            <h2>Create Account</h2>
+                            <form id="registerFormElement">
+                                <input type="email" id="registerEmail" placeholder="Email" required>
+                                <input type="password" id="registerPassword" placeholder="Password" required>
+                                <input type="password" id="registerPasswordConfirm" placeholder="Confirm Password"
+                                    required>
+                                <button type="submit" class="btn btn-primary">Create Account</button>
+                            </form>
+                            <button id="googleSignUpBtn" class="btn btn-google">
+                                <svg width="18" height="18" xmlns="http://www.w3.org/2000/svg">
+                                    <g fill="none" fill-rule="evenodd">
+                                        <path
+                                            d="M17.6 9.2l-.1-1.8H9v3.4h4.8C13.6 12 13 13 12 13.6v2.2h3a8.8 8.8 0 0 0 2.6-6.6z"
+                                            fill="#4285F4" fill-rule="nonzero" />
+                                        <path
+                                            d="M9 18c2.4 0 4.5-.8 6-2.2l-3-2.2a5.4 5.4 0 0 1-8-2.9H1V13a9 9 0 0 0 8 5z"
+                                            fill="#34A853" fill-rule="nonzero" />
+                                        <path d="M4 10.7a5.4 5.4 0 0 1 0-3.4V5H1a9 9 0 0 0 0 8l3-2.3z" fill="#FBBC05"
+                                            fill-rule="nonzero" />
+                                        <path
+                                            d="M9 3.6c1.3 0 2.5.4 3.4 1.3L15 2.3A9 9 0 0 0 1 5l3 2.4a5.4 5.4 0 0 1 5-3.7z"
+                                            fill="#EA4335" fill-rule="nonzero" />
+                                    </g>
+                                </svg>
+                                Sign up with Google
+                            </button>
+                            <p class="switch-auth">Already have an account? <a href="#" id="showLogin">Sign in</a></p>
+                        </div>
+                    </div>
+                </div>
+
+                <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+                <script src="pricing.js"></script>
+</body>
+
+</html>

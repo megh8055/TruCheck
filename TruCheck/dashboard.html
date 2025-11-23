@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TruCheck Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body>
+
+    <!-- Login Screen -->
+    <div id="loginContainer" class="login-container">
+        <div class="login-box">
+            <div class="logo" style="justify-content: center; margin-bottom: 20px;">
+                <img src="TruCheck.jpg" alt="Logo" width="32" height="32">
+                <h2>TruCheck</h2>
+            </div>
+            <h3>Welcome Back</h3>
+            <p style="color: var(--text-muted); margin-bottom: 20px;">Sign in to access your Family Shield</p>
+            <input type="email" id="loginEmailInput" placeholder="Enter your email">
+            <button id="loginBtn" class="btn-primary full-width">Sign In / Register</button>
+        </div>
+    </div>
+
+    <!-- Main App (Hidden until login) -->
+    <div class="app-container hidden">
+        <aside class="sidebar">
+            <div class="logo">
+                <img src="TruCheck.jpg" alt="Logo" width="24" height="24">
+                <h2>TruCheck</h2>
+                <span class="badge">PREMIUM</span>
+            </div>
+            <nav>
+                <ul>
+                    <li class="active" id="navFamilyShield">Family Shield</li>
+                    <li id="navUpgradePlan"><a href="upgrade.html" style="text-decoration: none; color: inherit;">Upgrade Plan</a></li>
+                    <li id="navAlertSettings">Alert Settings</li>
+                    <li id="navBilling">Billing</li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="content">
+            <header>
+                <h1>Family Protection Hub</h1>
+                <div class="user-profile">
+                    <span id="userStatus">Free Plan</span>
+                    <button id="upgradeBtn" class="btn-primary">Upgrade to Premium</button>
+                </div>
+            </header>
+
+            <div class="dashboard-grid">
+                <!-- Family Members Card -->
+                <div class="card">
+                    <div class="card-header">
+                        <h3>Monitored Accounts</h3>
+                        <span class="count" id="memberCount">0/4</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="add-member-form">
+                            <input type="email" id="newMemberEmail" placeholder="Enter family member email">
+                            <button id="addMemberBtn" class="btn-secondary" disabled>Add</button>
+                        </div>
+                        <ul class="member-list" id="memberList">
+                            <!-- Members will be injected here -->
+                            <li class="empty-state">Upgrade to Premium to add family members.</li>
+                        </ul>
+                        <button id="openPaymentModalBtn" class="btn-secondary" style="margin-top: 15px; width: 100%;">Upgrade Now</button>
+                    </div>
+                </div>
+
+                <!-- Alert Configuration Card -->
+                <div class="card">
+                    <div class="card-header">
+                        <h3>Instant Alerts</h3>
+                    </div>
+                    <div class="card-body">
+                        <p style="color: var(--text-muted); font-size: 13px; margin-bottom: 15px;">
+                            Receive immediate SMS & Email notifications if any family member's data is found in a
+                            breach.
+                        </p>
+                        <div class="form-group">
+                            <label>Your Phone (SMS)</label>
+                            <input type="tel" id="alertPhone" placeholder="+1 (555) 000-0000" disabled>
+                        </div>
+                        <div class="form-group">
+                            <label>Your Email</label>
+                            <input type="email" id="alertEmail" placeholder="you@example.com" disabled>
+                        </div>
+                        <button id="saveAlertsBtn" class="btn-secondary" disabled>Save Settings</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Payment Modal -->
+    <div id="paymentModal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Upgrade to Premium</h2>
+            <p style="color: var(--text-muted);">Unlock Family Protection for 4 members & Instant Alerts.</p>
+            <div class="price-tag">$4.99 / month</div>
+
+            <form id="paymentForm">
+                <div class="form-group">
+                    <label>Card Number</label>
+                    <input type="text" placeholder="0000 0000 0000 0000" required>
+                </div>
+                <div class="row">
+                    <div class="form-group">
+                        <label>Expiry</label>
+                        <input type="text" placeholder="MM/YY" required>
+                    </div>
+                    <div class="form-group">
+                        <label>CVC</label>
+                        <input type="text" placeholder="123" required>
+                    </div>
+                </div>
+                <button type="submit" class="btn-primary full-width">Pay & Activate</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="dashboard.js"></script>
+</body>
+
+</html>
